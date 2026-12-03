@@ -196,6 +196,7 @@ jobs:
         uses: actions/checkout@v7.0.1
         with:
           ref: ${{ vars.RELEASE_BRANCH }}
+          persist-credentials: false
 
       - name: Restore Documents from ${{ github.ref_name }}
         run: |
