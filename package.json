@@ -29,7 +29,7 @@
     "@actions/github": "^9.1.1"
   },
   "devDependencies": {
-    "@octokit/openapi-webhooks-types": "^12.2.0",
+    "@octokit/openapi-webhooks-types": "^12.2.1",
     "@tsconfig/node24": "^24.0.6",
     "@tsconfig/strictest": "^2.0.9",
     "@types/node": "^24.19.5",
